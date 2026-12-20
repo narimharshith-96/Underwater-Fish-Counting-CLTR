@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.venv/
+venv/
+
+# Dataset and generated training data
+data/*
+!data/README.md
+IOC_prepared/
+npydata/
+images/
+annotations/
+
+# Model weights and training outputs
+*.pth
+*.pt
+*.ckpt
+checkpoints/*
+!checkpoints/README.md
+runs/
+outputs/
+run_ft/
+smoke/

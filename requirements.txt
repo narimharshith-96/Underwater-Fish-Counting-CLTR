@@ -1,0 +1,11 @@
+# Core libraries used by the project.
+# Install a PyTorch build compatible with your CUDA/runtime separately.
+numpy
+scipy
+Pillow
+opencv-python
+h5py
+tensorboard
+matplotlib
+pandas
+tqdm
