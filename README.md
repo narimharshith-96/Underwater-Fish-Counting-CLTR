@@ -40,15 +40,18 @@ The notebook was originally written for Kaggle. Before running it elsewhere:
    a documented threshold.
 
 ## Dataset
-IOCFish5K is not included in this repository. Obtain it from its official
-source and follow its access terms and license. Do not upload the dataset
-without permission.
+For this project, I used the IOCFish5K dataset to train and evaluate my CLTR-based fish counting model.
 
-## Attribution
-This project adapts the CLTR research implementation. Before publishing
-source code, retain the original license and copyright notices, cite the
-original paper/repository, and clearly identify project-specific changes.
+The dataset is not uploaded to this repository because of its size. It needs to be downloaded separately and prepared before running the training notebook.
 
-## Results
-Only add metrics after verifying the metric implementation and evaluation
-protocol. Include the number of images, confidence threshold, and split.
+## Acknowledgements
+This project is based on the CLTR (Counting with Transformers) research implementation. I adapted the existing implementation for underwater fish counting using the IOCFish5K dataset and made changes to the training and evaluation pipeline.
+
+I would like to acknowledge the original CLTR authors for their research and implementation, which served as the foundation for this project.
+
+## Results and Evaluation
+I evaluated the fine-tuned model using MAE, MSE and NAE to measure its fish-counting performance.
+
+The project is currently in the experimental stage. I am working on improving the model's accuracy, particularly when counting fish in densely populated underwater images.
+
+The evaluation results and prediction examples are included in the results/ folder.
